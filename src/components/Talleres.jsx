@@ -1,3 +1,4 @@
+import { whatsappUrl } from "../whatsapp.js";
 import "./Talleres.css";
 
 const TALLERES = [
@@ -5,6 +6,7 @@ const TALLERES = [
     tag: "Piscina UCM",
     color: "blue",
     title: "Natación por hora",
+    message: "Hola, quiero información sobre natación por hora en la piscina UCM.",
     desc: "Bloques horarios en la piscina temperada de la UCM, para grupos e individuales, con agenda flexible según disponibilidad.",
     schedule: "Reserva por hora",
     place: "Piscina Temperada UCM",
@@ -20,6 +22,7 @@ const TALLERES = [
     tag: "Institucional",
     color: "red",
     title: "Eventos deportivos con instituciones",
+    message: "Hola, quiero información para organizar un evento deportivo con mi institución.",
     desc: "Diseño y ejecución de eventos, torneos y jornadas junto a instituciones públicas y privadas: municipios, corporaciones de deporte, colegios y clubes.",
     schedule: "Según convocatoria",
     place: "Talca y la región",
@@ -34,6 +37,7 @@ const TALLERES = [
     tag: "Consultoría",
     color: "green",
     title: "Asesorías en gestión de proyectos deportivos",
+    message: "Hola, quiero información sobre asesorías en gestión de proyectos deportivos.",
     desc: "Acompañamos a municipios, clubes y corporaciones en la planificación, postulación y ejecución de proyectos deportivos.",
     schedule: "Bajo consulta",
     place: "Presencial y remoto",
@@ -49,6 +53,7 @@ const TALLERES = [
     tag: "Alianzas",
     color: "blue",
     title: "Convenios con empresas",
+    message: "Hola, quiero información sobre convenios para mi empresa.",
     desc: "Programas deportivos para colaboradores y comunidad, con convenios anuales adaptados a cada empresa.",
     schedule: "Convenios anuales",
     place: "A medida de cada empresa",
@@ -63,6 +68,7 @@ const TALLERES = [
     tag: "A domicilio",
     color: "green",
     title: "Programas personalizados",
+    message: "Hola, quiero información sobre los programas personalizados a domicilio.",
     desc: "Sesiones a la medida para personas con discapacidad y adultos mayores, con horarios flexibles y atención en tu hogar.",
     schedule: "Horarios flexibles",
     place: "Talca y alrededores",
@@ -78,6 +84,7 @@ const TALLERES = [
     tag: "Comunidad",
     color: "red",
     title: "Talleres deportivos abiertos",
+    message: "Hola, quiero información sobre los talleres deportivos abiertos.",
     desc: "Fútbol, baloncesto y otras disciplinas para descubrir tu pasión y mejorar tu condición física con los mejores entrenadores.",
     schedule: "Inscripciones abiertas",
     place: "Talca",
@@ -121,6 +128,15 @@ export default function Talleres() {
                   <dd>{t.place}</dd>
                 </div>
               </dl>
+              <a
+                className="btn taller-card__cta"
+                href={whatsappUrl(t.message)}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Consultar por WhatsApp: ${t.title}`}
+              >
+                Consultar por WhatsApp
+              </a>
             </article>
           ))}
         </div>

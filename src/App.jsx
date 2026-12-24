@@ -8,6 +8,7 @@ import EventoGaleria from "./components/EventoGaleria.jsx";
 import Galeria from "./components/Galeria.jsx";
 import Contacto from "./components/Contacto.jsx";
 import Footer from "./components/Footer.jsx";
+import WhatsAppFlotante from "./components/WhatsAppFlotante.jsx";
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
         <Contacto />
       </main>
       <Footer />
+      <WhatsAppFlotante />
     </>
   );
 }

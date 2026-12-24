@@ -1,0 +1,34 @@
+.wa-flotante {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .wa-flotante {
+    position: fixed;
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    z-index: 90;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 0 18px;
+    border-radius: 999px;
+    background: #0f7a43;
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 700;
+    box-shadow: 0 8px 22px rgba(11, 24, 50, 0.35);
+  }
+
+  .wa-flotante:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+  }
+
+  /* Espacio para que el botón no tape el pie de página. */
+  .site-footer {
+    padding-bottom: 88px;
+  }
+}

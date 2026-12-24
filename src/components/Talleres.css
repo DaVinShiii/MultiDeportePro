@@ -18,6 +18,9 @@
 
 .taller-card {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 6px;
@@ -79,6 +82,7 @@
 }
 
 .taller-card__meta {
+  align-self: stretch;
   display: flex;
   gap: 24px;
   margin: 0;
@@ -100,6 +104,22 @@
   margin: 0;
   font-size: 0.85rem;
   font-weight: 600;
+}
+
+.taller-card__meta {
+  margin-bottom: 22px;
+}
+
+.taller-card__cta {
+  margin-top: auto;
+  background: #0f7a43;
+  color: #fff;
+  padding: 13px 18px;
+  font-size: 0.78rem;
+}
+
+.taller-card__cta:hover {
+  background: #0b6136;
 }
 
 @media (max-width: 760px) {
