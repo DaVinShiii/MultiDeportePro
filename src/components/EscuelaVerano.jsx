@@ -20,15 +20,24 @@ export default function EscuelaVerano() {
               <dd>Lunes, martes y miércoles, 11:00 a 12:00</dd>
             </div>
             <div>
-              <dt>Valor total</dt>
-              <dd>$57.000, en dos pagos</dd>
+              <dt>Valores</dt>
               <dd className="verano__pagos">
-                <span>Hoy, al inscribirte</span>
+                <span>
+                  <strong>Inscripción</strong>
+                  <small>Se paga al inscribirte</small>
+                </span>
                 <strong>$28.500</strong>
               </dd>
               <dd className="verano__pagos">
-                <span>En enero, al empezar</span>
+                <span>
+                  <strong>Mensualidad de enero</strong>
+                  <small>Se paga al empezar el taller</small>
+                </span>
                 <strong>$28.500</strong>
+              </dd>
+              <dd className="verano__pagos verano__pagos--total">
+                <strong>Total</strong>
+                <strong>$57.000</strong>
               </dd>
             </div>
           </dl>
