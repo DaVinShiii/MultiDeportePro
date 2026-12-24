@@ -5,8 +5,8 @@ const base = import.meta.env.BASE_URL;
 const MOMENTOS = [
   { title: "Teno Te Incluye — deporte adaptado", tag: "19 agosto", img: `${base}gallery/teno-te-incluye.jpg` },
   { title: "Paratenismo de mesa", tag: "Deporte adaptado", img: `${base}gallery/paratenismo-mesa.jpg` },
-  { title: "Natación en la piscina UCM", tag: "Piscina UCM", img: `${base}gallery/piscina-ucm-ninos.jpg` },
-  { title: "Clases de natación infantil", tag: "Piscina UCM", img: `${base}gallery/piscina-ucm-clase.jpg` },
+  { title: "Natación con niños y niñas", tag: "Natación", img: `${base}gallery/piscina-ucm-ninos.jpg` },
+  { title: "Clases de natación infantil", tag: "Natación", img: `${base}gallery/piscina-ucm-clase.jpg` },
   { title: "Tenis de mesa, Infinity Talca", tag: "Semanal", img: `${base}gallery/tenis-mesa-infinity.jpg` },
   { title: "Entrenamiento de tenis de mesa", tag: "MultiDeporte Pro", img: `${base}gallery/tenis-mesa-entrenamiento.jpg` },
 ];

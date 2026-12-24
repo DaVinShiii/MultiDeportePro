@@ -6,7 +6,7 @@ const base = import.meta.env.BASE_URL;
 
 const MAIN_PHOTOS = [
   { src: `${base}gallery/tenis-mesa-entrenamiento.jpg`, alt: "Entrenamiento de tenis de mesa MultiDeporte Pro" },
-  { src: `${base}gallery/piscina-ucm-ninos.jpg`, alt: "Natación en la piscina temperada UCM" },
+  { src: `${base}gallery/piscina-ucm-ninos.jpg`, alt: "Clase grupal de natación con niños y niñas" },
   { src: `${base}gallery/tenis-mesa-infinity.jpg`, alt: "Tenis de mesa en Infinity Talca" },
 ];
 
@@ -58,7 +58,7 @@ export default function Hero() {
             Muévete <span>sin límites</span>
           </h1>
           <p className="hero__lead">
-            Natación por hora en la piscina temperada UCM, eventos deportivos con instituciones
+            Natación por hora en la Piscina Atenas de Talca, eventos deportivos con instituciones
             públicas y privadas, asesorías en gestión de proyectos deportivos y convenios con
             empresas. Deporte para todos, con entrenadores que inspiran.
           </p>

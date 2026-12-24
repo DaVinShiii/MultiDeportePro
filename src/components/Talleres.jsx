@@ -3,13 +3,13 @@ import "./Talleres.css";
 
 const TALLERES = [
   {
-    tag: "Piscina UCM",
+    tag: "Piscina Atenas",
     color: "blue",
     title: "Natación por hora",
-    message: "Hola, quiero información sobre natación por hora en la piscina UCM.",
-    desc: "Bloques horarios en la piscina temperada de la UCM, para grupos e individuales, con agenda flexible según disponibilidad.",
+    message: "Hola, quiero información sobre natación por hora en la Piscina Atenas.",
+    desc: "Bloques horarios en la Piscina Atenas, para grupos e individuales, con agenda flexible según disponibilidad.",
     schedule: "Reserva por hora",
-    place: "Piscina Temperada UCM",
+    place: "Piscina Atenas, Talca",
     icon: (
       <svg viewBox="0 0 48 48" width="30" height="30" fill="none">
         <path d="M6 34c4 0 4-4 8-4s4 4 8 4 4-4 8-4 4 4 8 4 4-4 8-4" stroke="currentColor" strokeWidth="3" fill="none" strokeLinecap="round" />
