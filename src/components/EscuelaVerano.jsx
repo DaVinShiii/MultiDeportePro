@@ -20,6 +20,10 @@ export default function EscuelaVerano() {
               <dd>Lunes, martes y miércoles, 11:00 a 12:00</dd>
             </div>
             <div>
+              <dt>Lugar</dt>
+              <dd>Piscina Atenas, Talca</dd>
+            </div>
+            <div>
               <dt>Valores</dt>
               <dd className="verano__pagos">
                 <span>
