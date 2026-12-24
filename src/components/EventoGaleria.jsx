@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useAutoScroll } from "../hooks/useAutoScroll.js";
 import "./EventoGaleria.css";
 
 const base = import.meta.env.BASE_URL;
@@ -26,51 +26,7 @@ function Group({ innerRef, hidden }) {
 }
 
 export default function EventoGaleria() {
-  const trackRef = useRef(null);
-  const groupRef = useRef(null);
-  const pausedRef = useRef(false);
-
-  useEffect(() => {
-    const track = trackRef.current;
-    const group = groupRef.current;
-    if (!track || !group) return;
-
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduceMotion) return;
-
-    let frame;
-    const speed = 0.5; // px per frame
-
-    const step = () => {
-      if (!pausedRef.current) {
-        const groupWidth = group.getBoundingClientRect().width;
-        track.scrollLeft += speed;
-        if (track.scrollLeft >= groupWidth) {
-          track.scrollLeft -= groupWidth;
-        }
-      }
-      frame = requestAnimationFrame(step);
-    };
-    frame = requestAnimationFrame(step);
-
-    const pause = () => (pausedRef.current = true);
-    const resume = () => (pausedRef.current = false);
-
-    track.addEventListener("pointerdown", pause);
-    track.addEventListener("pointerup", resume);
-    track.addEventListener("pointerleave", resume);
-    track.addEventListener("touchstart", pause, { passive: true });
-    track.addEventListener("touchend", resume);
-
-    return () => {
-      cancelAnimationFrame(frame);
-      track.removeEventListener("pointerdown", pause);
-      track.removeEventListener("pointerup", resume);
-      track.removeEventListener("pointerleave", resume);
-      track.removeEventListener("touchstart", pause);
-      track.removeEventListener("touchend", resume);
-    };
-  }, []);
+  const { trackRef, groupRef } = useAutoScroll(30);
 
   return (
     <section className="evento-galeria">

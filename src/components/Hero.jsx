@@ -10,7 +10,6 @@ const MAIN_PHOTOS = [
 ];
 
 const ACCENT_PHOTOS = [
-  { src: `${base}gallery/teno-te-incluye.jpg`, alt: "Jornada Teno Te Incluye, deporte adaptado" },
   { src: `${base}gallery/paratenismo-mesa.jpg`, alt: "Paratenismo de mesa" },
   { src: `${base}gallery/piscina-ucm-clase.jpg`, alt: "Clase de natación infantil" },
 ];
