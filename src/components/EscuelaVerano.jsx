@@ -21,8 +21,15 @@ export default function EscuelaVerano() {
             </div>
             <div>
               <dt>Valor total</dt>
-              <dd>$57.000</dd>
-              <dd className="verano__nota">$28.500 al inscribirte y $28.500 al inicio, en enero</dd>
+              <dd>$57.000, en dos pagos</dd>
+              <dd className="verano__pagos">
+                <span>Hoy, al inscribirte</span>
+                <strong>$28.500</strong>
+              </dd>
+              <dd className="verano__pagos">
+                <span>En enero, al empezar</span>
+                <strong>$28.500</strong>
+              </dd>
             </div>
           </dl>
           <a

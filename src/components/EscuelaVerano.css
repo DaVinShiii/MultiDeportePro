@@ -52,10 +52,15 @@
   font-weight: 700;
 }
 
-.verano__datos .verano__nota {
-  font-size: 0.95rem;
+.verano__datos .verano__pagos {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 320px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  font-size: 1rem;
   font-weight: 400;
-  margin-top: 2px;
 }
 
 .verano__cta {
