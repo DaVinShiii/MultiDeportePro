@@ -75,21 +75,6 @@ export default function Hero() {
               Escríbenos por WhatsApp
             </a>
           </div>
-
-          <dl className="hero__stats">
-            <div>
-              <dt>Disciplinas</dt>
-              <dd>4+</dd>
-            </div>
-            <div>
-              <dt>Modalidad</dt>
-              <dd>A domicilio</dd>
-            </div>
-            <div>
-              <dt>Horarios</dt>
-              <dd>Flexibles</dd>
-            </div>
-          </dl>
         </div>
 
         <div className="hero__visual">
