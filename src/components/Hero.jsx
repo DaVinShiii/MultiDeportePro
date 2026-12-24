@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { INSCRIPCION_VERANO_URL } from "../inscripcion.js";
 import "./Hero.css";
 
 const base = import.meta.env.BASE_URL;
@@ -44,6 +45,14 @@ export default function Hero() {
 
       <div className="container hero__grid">
         <div className="hero__copy">
+          <a
+            className="hero__aviso"
+            href={INSCRIPCION_VERANO_URL}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Natación verano 2027: <strong>inscríbete aquí</strong>
+          </a>
           <p className="eyebrow hero__eyebrow">Talca · Deporte inclusivo</p>
           <h1 className="hero__title">
             Muévete <span>sin límites</span>

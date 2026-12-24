@@ -46,6 +46,35 @@
   align-items: center;
 }
 
+.hero__aviso {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 6px;
+  min-height: 44px;
+  padding: 8px 16px;
+  margin-bottom: 24px;
+  border-radius: 6px;
+  background: #1f5bbd;
+  color: #fff;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.hero__aviso strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hero__aviso:hover {
+  background: #194c9f;
+}
+
+.hero__aviso:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
 .hero__eyebrow {
   color: var(--green);
   margin: 0 0 18px;

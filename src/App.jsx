@@ -1,6 +1,7 @@
 import Header from "./components/Header.jsx";
 import Hero from "./components/Hero.jsx";
 import Schedule from "./components/Schedule.jsx";
+import EscuelaVerano from "./components/EscuelaVerano.jsx";
 import Talleres from "./components/Talleres.jsx";
 import Nosotros from "./components/Nosotros.jsx";
 import Video from "./components/Video.jsx";
@@ -17,6 +18,7 @@ export default function App() {
       <main>
         <Hero />
         <Schedule />
+        <EscuelaVerano />
         <Talleres />
         <Nosotros />
         <Video />

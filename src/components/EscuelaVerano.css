@@ -1,0 +1,83 @@
+.verano {
+  background: #1f5bbd;
+  color: #fff;
+  padding: 64px 0;
+  scroll-margin-top: 70px;
+}
+
+.verano__row {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.verano .eyebrow {
+  margin: 0;
+}
+
+.verano h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: clamp(2rem, 4.4vw, 3.2rem);
+  line-height: 1.1;
+  margin: 12px 0 14px;
+}
+
+.verano__lead {
+  margin: 0;
+  max-width: 44ch;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.verano__datos {
+  display: grid;
+  gap: 18px;
+  margin: 0 0 24px;
+}
+
+.verano__datos dt {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.verano__datos dd {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.verano__datos .verano__nota {
+  font-size: 0.95rem;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+.verano__cta {
+  background: #fff;
+  color: var(--navy);
+}
+
+.verano__cta:hover {
+  background: var(--bone);
+}
+
+.verano__cta:focus-visible {
+  outline-color: #fff;
+}
+
+@media (max-width: 760px) {
+  .verano {
+    padding: 52px 0;
+  }
+
+  .verano__row {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}

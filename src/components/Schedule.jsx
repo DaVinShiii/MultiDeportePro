@@ -2,6 +2,7 @@ import { useAutoScroll } from "../hooks/useAutoScroll.js";
 import "./Schedule.css";
 
 const ITEMS = [
+  { time: "VERANO 2027", title: "Escuela de natación", place: "Inscripciones abiertas" },
   { time: "POR HORA", title: "Natación piscina UCM", place: "Piscina Temperada UCM" },
   { time: "SEGÚN CONVOCATORIA", title: "Eventos con instituciones", place: "Talca y la región" },
   { time: "CONVENIOS ANUALES", title: "Alianzas con empresas", place: "A medida de cada empresa" },
